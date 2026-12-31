@@ -1,4 +1,4 @@
-name: Sonar-qube
+name: Sonar-qube-ci
 
 on:
   push:
